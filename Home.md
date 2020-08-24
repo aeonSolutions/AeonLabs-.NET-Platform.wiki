@@ -7,7 +7,7 @@ This wiki is the main source of documentation for **developers** working with (o
 | About AeonLabs | Project & Community              | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [About AeonLabs ](AeonLabs -overview) | [Project & Community](AeonLabs -project-and-community)       | [Setup Guide](Setting-up-AeonLabs ) | [Technical Documentation](AeonLabs -technical-documentation)|
+| [About AeonLabs ](AeonLabs-overview) | [Project & Community](AeonLabs-project-and-community)       | [Setup Guide](Setting-up-AeonLabs ) | [Technical Documentation](AeonLabs-technical-documentation)|
 | Introducing AeonLabs - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running AeonLabs | Detailed technical documentation on AeonLabs and its six sub-systems |
 
 ## Questions or need help?
